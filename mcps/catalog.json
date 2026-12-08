@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Curated Model Context Protocol servers for AI-assisted development",
   "license": "MIT",
-  "lastUpdated": "2026-11-02",
-  "totalServers": 236,
+  "lastUpdated": "2026-12-08",
+  "totalServers": 237,
   "categories": [
     {
       "name": "Official Reference",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Blockchain",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Mobile",
@@ -4782,6 +4782,31 @@
         "observability"
       ],
       "notes": "Remote Streamable HTTP MCP endpoint at https://logbrew.co/mcp with OAuth sign-in; the read scope is enough to investigate, and changes need the separate write scope. The linked repository holds the server source (Apache-2.0). Generous free tier, no card needed. Setup for other clients: https://docs.logbrew.co/guides/mcp"
+    },
+    {
+      "id": "chainlove",
+      "name": "Chain.Love MCP",
+      "category": "Blockchain",
+      "github": "https://github.com/Chain-Love/chain.love-mcp",
+      "stars": 0,
+      "description": "Hosted remote MCP server and gateway to discover and compare Web3 infrastructure across 50+ blockchains (RPCs, indexers, oracles, storage, compute, and dev tools) plus downstream MCP servers via one Streamable HTTP endpoint.",
+      "install": "claude mcp add --transport http chainlove https://app.chain.love/mcp",
+      "remote": "streamable-http",
+      "verified": false,
+      "source": "github",
+      "sourceType": "official",
+      "website": "https://www.chain.love/mcp-gateway",
+      "lastUpdated": "2026-12-08",
+      "tags": [
+        "blockchain",
+        "web3",
+        "rpc",
+        "gateway",
+        "remote",
+        "streamable-http",
+        "infrastructure"
+      ],
+      "notes": "Hosted Streamable HTTP MCP gateway at https://app.chain.love/mcp; optional x-chainlove-cred-<credentialKey> headers for private downstream MCPs; docs at https://chain-love.gitbook.io/mcp-module."
     }
   ]
 }
